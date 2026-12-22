@@ -17,3 +17,5 @@ jobs:
           retry_count: "5"
           retry_wait_time: "60"
           feed_list: "https://medium.com/feed/@kuharan, https://www.youtube.com/feeds/videos.xml?channel_id=UCSkop5Sh8DGceGawv-dcAPg"
+          feed_names: "📝 Medium,▶️ YouTube"
+          template: "- $feedName — [$title]($url)$newline$newline"
