@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kuharan Bhowmik</h1>
-<h3 align="center">A passionate AWS and Azure Cloud developer from India</h3>
+<h3 align="center">Specialist Data Engineer building reliable data pipelines with Databricks, PySpark, Python and SQL</h3>
 
 
 
@@ -11,7 +11,7 @@ ___
 
 ___
 
-- 🔭 I’m currently working on **Azure Data Factory, Databricks, AWS Lambda, ECS, Fargate, Docker**
+- 🔭 I’m currently working mainly with **Databricks, PySpark, Python and SQL**
 
 - 👨‍💻 All of my projects are available at [https://github.com/kuharan?tab=repositories](https://github.com/kuharan?tab=repositories)
 
