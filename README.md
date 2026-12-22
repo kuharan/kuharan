@@ -19,6 +19,7 @@ ___
 
 ### Medium Blogs and Youtube posts
 <!-- BLOG-POST-LIST:START -->
+- [Data Engineering with Databricks and Real-World Challenges — Part 2](https://kuharan.medium.com/data-engineering-with-databricks-and-real-world-challenges-part-2-8f8fb2665051?source=rss-471f406f5ef6------2)
 - [Data Engineering with Databricks and Real-World Challenges — Part 1](https://medium.com/analytics-vidhya/data-engineering-with-databricks-and-real-world-challenges-part-1-b284528b170c?source=rss-471f406f5ef6------2)
 - [How a Small Team from Kolkata Helped Microsoft Fix a Bug in Azure Data Factory](https://towardsdev.com/how-a-small-team-from-kolkata-helped-microsoft-fix-a-bug-in-azure-data-factory-362a17208ae2?source=rss-471f406f5ef6------2)
 - [Automate Your Naukri Profile with Python and Selenium](https://medium.com/analytics-vidhya/automate-your-naukri-profile-with-python-and-selenium-2ef81b333f03?source=rss-471f406f5ef6------2)
@@ -28,7 +29,6 @@ ___
 - [From Aliens to Millennials: Exploring America’s Fascination and India’s Potential](https://kuharan.medium.com/from-aliens-to-millennials-exploring-americas-fascination-and-india-s-potential-3874848a0356?source=rss-471f406f5ef6------2)
 - [Databricks — Mastering Delta Tables: Unleashing the Power of Column Names with Spaces](https://towardsdev.com/databricks-mastering-delta-tables-unleashing-the-power-of-column-names-with-spaces-55f18c0c22bc?source=rss-471f406f5ef6------2)
 - [Building Resilient Data Pipelines with PySpark and Azure Data Factory: Lessons from Real-World…](https://towardsdev.com/building-resilient-data-pipelines-with-pyspark-and-azure-data-factory-lessons-from-real-world-f56ce834d1b9?source=rss-471f406f5ef6------2)
-- [How to handle AWS Lambda timeout issues](https://aws.plainenglish.io/how-to-handle-aws-lambda-timeout-issues-24025f4714d8?source=rss-471f406f5ef6------2)
 <!-- BLOG-POST-LIST:END -->
 
 ___
