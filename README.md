@@ -19,6 +19,24 @@ ___
 
 ### Medium Blogs and Youtube posts
 <!-- BLOG-POST-LIST:START -->
+- ▶️ YouTube — [MCP Explained: How AI Agents Use Tools, Resources and Prompts Safely | Model Context Protocol](https://www.youtube.com/watch?v=o7IsQCuwuLI)
+
+
+- ▶️ YouTube — [SCD Types 0 to 6 Explained with Real Examples | Slowly Changing Dimensions](https://www.youtube.com/watch?v=DWcKnByRfCg)
+
+
+- ▶️ YouTube — [Would You Let an AI Agent Post Without Approval? #Shorts](https://www.youtube.com/shorts/NkiDY9b2MlI)
+
+
+- ▶️ YouTube — [A Silent Partial Load Is Worse Than a Duplicate #Shorts](https://www.youtube.com/shorts/91emDTLq6-k)
+
+
+- ▶️ YouTube — [My AI Agent Replied Twice Without Approval #Shorts](https://www.youtube.com/shorts/7yp1f_U4CSk)
+
+
+- 📝 Medium — [The ADF Trick That Finally Got My API Data Into a Delta Table](https://kuharan.medium.com/the-adf-trick-that-finally-got-my-api-data-into-a-delta-table-c6415111cff5?source=rss-471f406f5ef6------2)
+
+
 - ▶️ YouTube — [Why Managers Might Win in the Age of AI Agents](https://www.youtube.com/watch?v=OQf7JFnGXQw)
 
 
@@ -44,24 +62,6 @@ ___
 
 
 - ▶️ YouTube — [Climbing the Tech Ladder: Mastering High Salary &amp; Negotiation Skills](https://www.youtube.com/watch?v=qT0f8UWGCUQ)
-
-
-- ▶️ YouTube — [Automate Your Naukri.com Search with Python in Easy Way](https://www.youtube.com/watch?v=lSMZLCYXJgA)
-
-
-- 📝 Medium — [Automate Your Naukri Profile with Python and Selenium](https://medium.com/analytics-vidhya/automate-your-naukri-profile-with-python-and-selenium-2ef81b333f03?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Turning Delta Tables into CSV for Download: Your Ultimate How-To Guide!](https://kuharan.medium.com/turning-delta-tables-into-csv-your-ultimate-how-to-guide-be5fa63183da?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Automating EC2 System Shutdown with Bash Script if the docker container is idle](https://kuharan.medium.com/automating-ec2-system-shutdown-with-bash-script-if-the-docker-container-is-idle-48840d12f46d?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Bengal Story: West Bengal’s Fading Legacy and Current Struggles](https://kuharan.medium.com/bengal-story-west-bengals-fading-legacy-and-current-struggles-fa349462c01c?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [From Aliens to Millennials: Exploring America’s Fascination and India’s Potential](https://kuharan.medium.com/from-aliens-to-millennials-exploring-americas-fascination-and-india-s-potential-3874848a0356?source=rss-471f406f5ef6------2)
 
 <!-- BLOG-POST-LIST:END -->
 
