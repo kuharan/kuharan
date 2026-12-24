@@ -19,28 +19,7 @@ ___
 
 ### Medium Blogs and Youtube posts
 <!-- BLOG-POST-LIST:START -->
-- ▶️ YouTube — [MCP Explained: How AI Agents Use Tools, Resources and Prompts Safely | Model Context Protocol](https://www.youtube.com/watch?v=o7IsQCuwuLI)
-
-
-- ▶️ YouTube — [SCD Types 0 to 6 Explained with Real Examples | Slowly Changing Dimensions](https://www.youtube.com/watch?v=DWcKnByRfCg)
-
-
-- ▶️ YouTube — [Would You Let an AI Agent Post Without Approval? #Shorts](https://www.youtube.com/shorts/NkiDY9b2MlI)
-
-
-- ▶️ YouTube — [A Silent Partial Load Is Worse Than a Duplicate #Shorts](https://www.youtube.com/shorts/91emDTLq6-k)
-
-
-- ▶️ YouTube — [My AI Agent Replied Twice Without Approval #Shorts](https://www.youtube.com/shorts/7yp1f_U4CSk)
-
-
 - 📝 Medium — [The ADF Trick That Finally Got My API Data Into a Delta Table](https://kuharan.medium.com/the-adf-trick-that-finally-got-my-api-data-into-a-delta-table-c6415111cff5?source=rss-471f406f5ef6------2)
-
-
-- ▶️ YouTube — [Why Managers Might Win in the Age of AI Agents](https://www.youtube.com/watch?v=OQf7JFnGXQw)
-
-
-- ▶️ YouTube — [What Is Moltbook? I Sent an AI Agent Inside](https://www.youtube.com/watch?v=sI0XdM-_ns0)
 
 
 - 📝 Medium — [Data Engineering with Databricks and Real-World Challenges — Part 2](https://kuharan.medium.com/data-engineering-with-databricks-and-real-world-challenges-part-2-8f8fb2665051?source=rss-471f406f5ef6------2)
@@ -52,16 +31,22 @@ ___
 - 📝 Medium — [How a Small Team from Kolkata Helped Microsoft Fix a Bug in Azure Data Factory](https://towardsdev.com/how-a-small-team-from-kolkata-helped-microsoft-fix-a-bug-in-azure-data-factory-362a17208ae2?source=rss-471f406f5ef6------2)
 
 
-- ▶️ YouTube — [Boost Your Delta Lake Performance AutoOptimizeWrite Option !!](https://www.youtube.com/shorts/bDq4Z8Kdkyg)
+- 📝 Medium — [Automate Your Naukri Profile with Python and Selenium](https://medium.com/analytics-vidhya/automate-your-naukri-profile-with-python-and-selenium-2ef81b333f03?source=rss-471f406f5ef6------2)
 
 
-- ▶️ YouTube — [Mastering ChatGPT: Top 5 Tips for Writing Effective Prompts!](https://www.youtube.com/watch?v=tAvTXpdCx8U)
+- 📝 Medium — [Turning Delta Tables into CSV for Download: Your Ultimate How-To Guide!](https://kuharan.medium.com/turning-delta-tables-into-csv-your-ultimate-how-to-guide-be5fa63183da?source=rss-471f406f5ef6------2)
 
 
-- ▶️ YouTube — [jiohotstar.com taken !! How to find alternative domain names ?](https://www.youtube.com/watch?v=rnB0R6Xm11w)
+- 📝 Medium — [Automating EC2 System Shutdown with Bash Script if the docker container is idle](https://kuharan.medium.com/automating-ec2-system-shutdown-with-bash-script-if-the-docker-container-is-idle-48840d12f46d?source=rss-471f406f5ef6------2)
 
 
-- ▶️ YouTube — [Climbing the Tech Ladder: Mastering High Salary &amp; Negotiation Skills](https://www.youtube.com/watch?v=qT0f8UWGCUQ)
+- 📝 Medium — [Bengal Story: West Bengal’s Fading Legacy and Current Struggles](https://kuharan.medium.com/bengal-story-west-bengals-fading-legacy-and-current-struggles-fa349462c01c?source=rss-471f406f5ef6------2)
+
+
+- 📝 Medium — [From Aliens to Millennials: Exploring America’s Fascination and India’s Potential](https://kuharan.medium.com/from-aliens-to-millennials-exploring-americas-fascination-and-india-s-potential-3874848a0356?source=rss-471f406f5ef6------2)
+
+
+- 📝 Medium — [Databricks — Mastering Delta Tables: Unleashing the Power of Column Names with Spaces](https://towardsdev.com/databricks-mastering-delta-tables-unleashing-the-power-of-column-names-with-spaces-55f18c0c22bc?source=rss-471f406f5ef6------2)
 
 <!-- BLOG-POST-LIST:END -->
 
