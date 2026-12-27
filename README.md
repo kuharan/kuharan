@@ -19,34 +19,49 @@ ___
 
 ### Medium Blogs and Youtube posts
 <!-- BLOG-POST-LIST:START -->
-- 📝 Medium — [The ADF Trick That Finally Got My API Data Into a Delta Table](https://kuharan.medium.com/the-adf-trick-that-finally-got-my-api-data-into-a-delta-table-c6415111cff5?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [AI Agent Tool Calling: 3 Retries Created 3 Orders &lpar;Idempotency Fix&rpar;](https://www.youtube.com/watch?v=9BFE4R0lkAU)
 
 
-- 📝 Medium — [Data Engineering with Databricks and Real-World Challenges — Part 2](https://kuharan.medium.com/data-engineering-with-databricks-and-real-world-challenges-part-2-8f8fb2665051?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [Chapter 4 - Python Numbers and Operators: Money Maths | Complete Python Course for Data Engineers](https://www.youtube.com/watch?v=qR7EWUj7HlI)
 
 
-- 📝 Medium — [Data Engineering with Databricks and Real-World Challenges — Part 1](https://medium.com/analytics-vidhya/data-engineering-with-databricks-and-real-world-challenges-part-1-b284528b170c?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [limit=0 Broke My MCP Tool?! #Shorts](https://www.youtube.com/shorts/vLPlRG0nqIU)
 
 
-- 📝 Medium — [How a Small Team from Kolkata Helped Microsoft Fix a Bug in Azure Data Factory](https://towardsdev.com/how-a-small-team-from-kolkata-helped-microsoft-fix-a-bug-in-azure-data-factory-362a17208ae2?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [BESCOM Ransomware Attack: 30 Minutes, Solar Portal Locked | Hacking Stories](https://www.youtube.com/watch?v=1t4aHtrGO5E)
 
 
-- 📝 Medium — [Automate Your Naukri Profile with Python and Selenium](https://medium.com/analytics-vidhya/automate-your-naukri-profile-with-python-and-selenium-2ef81b333f03?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [Will Developers Become AI Agent Managers? #Shorts](https://www.youtube.com/shorts/z5rRrqMrLdI)
 
 
-- 📝 Medium — [Turning Delta Tables into CSV for Download: Your Ultimate How-To Guide!](https://kuharan.medium.com/turning-delta-tables-into-csv-your-ultimate-how-to-guide-be5fa63183da?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [Chapter 4 - Azure Setup, RBAC and Cost Guardrails | Complete Databricks Course for Data Engineers](https://www.youtube.com/watch?v=UEh734NzAq4)
 
 
-- 📝 Medium — [Automating EC2 System Shutdown with Bash Script if the docker container is idle](https://kuharan.medium.com/automating-ec2-system-shutdown-with-bash-script-if-the-docker-container-is-idle-48840d12f46d?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [75% Agent = 42% in Production? #Shorts](https://www.youtube.com/shorts/3rXTk-k4TaI)
 
 
-- 📝 Medium — [Bengal Story: West Bengal’s Fading Legacy and Current Struggles](https://kuharan.medium.com/bengal-story-west-bengals-fading-legacy-and-current-struggles-fa349462c01c?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [Chapter 4 - PySpark RDDs: Transformations and Actions | Complete PySpark Course for Data Engineers](https://www.youtube.com/watch?v=bbTacTeu1Aw)
 
 
-- 📝 Medium — [From Aliens to Millennials: Exploring America’s Fascination and India’s Potential](https://kuharan.medium.com/from-aliens-to-millennials-exploring-americas-fascination-and-india-s-potential-3874848a0356?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [Kolkata ₹21,996 Live via MCP #Shorts](https://www.youtube.com/shorts/KyntfRemKa0)
 
 
-- 📝 Medium — [Databricks — Mastering Delta Tables: Unleashing the Power of Column Names with Spaces](https://towardsdev.com/databricks-mastering-delta-tables-unleashing-the-power-of-column-names-with-spaces-55f18c0c22bc?source=rss-471f406f5ef6------2)
+- ▶️ YouTube — [Chapter 4 - Entra ID Users &amp; Groups: Who Gets In? | Complete Azure Course for Data Engineers](https://www.youtube.com/watch?v=OK62jFaPUU0)
+
+
+- ▶️ YouTube — [2/3 Became 2/2? OpenAI Evals Trap #Shorts](https://www.youtube.com/shorts/6Lx5LQ4_UIM)
+
+
+- ▶️ YouTube — [Build an MCP Server for a Data Pipeline in Python — Live Coding, Real Error Fix](https://www.youtube.com/watch?v=ppRZNjH8SJM)
+
+
+- ▶️ YouTube — [Chapter 4 - ORDER BY, DISTINCT, LIMIT: Top Rows, No Lies | Complete SQL Course for Data Engineers](https://www.youtube.com/watch?v=9PLlEgWLxXA)
+
+
+- ▶️ YouTube — [FastMCP Broke in mcp 2.x?! 😱 #Shorts](https://www.youtube.com/shorts/2l2V1CYsqRM)
+
+
+- ▶️ YouTube — [Chapter 4 - Lambda Memory, Timeout, Env Vars | Complete AWS Lambda Course for Data Engineers](https://www.youtube.com/watch?v=DAOQb5g74kE)
 
 <!-- BLOG-POST-LIST:END -->
 
