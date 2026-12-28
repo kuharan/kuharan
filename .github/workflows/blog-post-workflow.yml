@@ -11,12 +11,33 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v5
+      # Guard: never let a failed/empty feed overwrite the README.
+      # If either feed is unreachable or returns no entries, fail here,
+      # before the update action runs, so the existing list stays intact.
+      - name: Check both feeds before updating
+        run: |
+          set -e
+          for url in \
+            "https://medium.com/feed/@kuharan" \
+            "https://www.youtube.com/feeds/videos.xml?channel_id=UCSkop5Sh8DGceGawv-dcAPg"; do
+            ok=""
+            for attempt in 1 2 3 4 5; do
+              body="$(curl -fsSL --max-time 30 "$url" || true)"
+              if printf '%s' "$body" | grep -qE '<(item|entry)>'; then
+                ok=1
+                break
+              fi
+              echo "Feed not ready (attempt $attempt): $url"
+              sleep 60
+            done
+            if [ -z "$ok" ]; then
+              echo "::error::Feed returned no entries, aborting so README is not overwritten: $url"
+              exit 1
+            fi
+          done
       - uses: gautamkrishnar/blog-post-workflow@master
         with:
           max_post_count: "15"
           retry_count: "5"
           retry_wait_time: "60"
           feed_list: "https://medium.com/feed/@kuharan, https://www.youtube.com/feeds/videos.xml?channel_id=UCSkop5Sh8DGceGawv-dcAPg"
-          feed_names: "📝 Medium,▶️ YouTube"
-          template: "$newline- $feedName — [$title]($url)$newline$newline"
-          
