@@ -19,35 +19,21 @@ ___
 
 ### Medium Blogs and Youtube posts
 <!-- BLOG-POST-LIST:START -->
-- 📝 Medium — [The ADF Trick That Finally Got My API Data Into a Delta Table](https://kuharan.medium.com/the-adf-trick-that-finally-got-my-api-data-into-a-delta-table-c6415111cff5?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Data Engineering with Databricks and Real-World Challenges — Part 2](https://kuharan.medium.com/data-engineering-with-databricks-and-real-world-challenges-part-2-8f8fb2665051?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Data Engineering with Databricks and Real-World Challenges — Part 1](https://medium.com/analytics-vidhya/data-engineering-with-databricks-and-real-world-challenges-part-1-b284528b170c?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [How a Small Team from Kolkata Helped Microsoft Fix a Bug in Azure Data Factory](https://towardsdev.com/how-a-small-team-from-kolkata-helped-microsoft-fix-a-bug-in-azure-data-factory-362a17208ae2?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Automate Your Naukri Profile with Python and Selenium](https://medium.com/analytics-vidhya/automate-your-naukri-profile-with-python-and-selenium-2ef81b333f03?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Turning Delta Tables into CSV for Download: Your Ultimate How-To Guide!](https://kuharan.medium.com/turning-delta-tables-into-csv-your-ultimate-how-to-guide-be5fa63183da?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Automating EC2 System Shutdown with Bash Script if the docker container is idle](https://kuharan.medium.com/automating-ec2-system-shutdown-with-bash-script-if-the-docker-container-is-idle-48840d12f46d?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Bengal Story: West Bengal’s Fading Legacy and Current Struggles](https://kuharan.medium.com/bengal-story-west-bengals-fading-legacy-and-current-struggles-fa349462c01c?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [From Aliens to Millennials: Exploring America’s Fascination and India’s Potential](https://kuharan.medium.com/from-aliens-to-millennials-exploring-americas-fascination-and-india-s-potential-3874848a0356?source=rss-471f406f5ef6------2)
-
-
-- 📝 Medium — [Databricks — Mastering Delta Tables: Unleashing the Power of Column Names with Spaces](https://towardsdev.com/databricks-mastering-delta-tables-unleashing-the-power-of-column-names-with-spaces-55f18c0c22bc?source=rss-471f406f5ef6------2)
-
+- [Raising max_turns Will Not Fix Your Loop #Shorts](https://www.youtube.com/shorts/xF0ZoCpQ3GI)
+- [Databricks Clusters Explained: Pools, Runtimes, Cost | Chapter 6 Complete Databricks Course](https://www.youtube.com/watch?v=ofpMJPGj8Hc)
+- [Find 1 Word in 1 TB #shorts](https://www.youtube.com/shorts/msM6xt-UOP8)
+- [Databricks Search Optimization: Find One Word in 1 TB of Text](https://www.youtube.com/watch?v=q7RQ9L5UAso)
+- [PySpark Schema Explained: Data Types and StructType | Chapter 6 Complete PySpark Course](https://www.youtube.com/watch?v=2hck5bqQDJk)
+- [Azure Policy Explained: Locks, Tags, Guardrails | Chapter 6 Complete Azure Course](https://www.youtube.com/watch?v=IVoZmI1XzY8)
+- [50 Calls, Zero Progress?! AI Agent Loop #Shorts](https://www.youtube.com/shorts/cRCIIvern4g)
+- [₹3.63 Crore in 17 Minutes #shorts](https://www.youtube.com/shorts/URaFCM5oOwI)
+- [Jio Payments Bank Hack: ₹3.63 Crore in 17 Minutes | Hacking Stories](https://www.youtube.com/watch?v=IqS_5Zh5yb4)
+- [SQL INSERT UPDATE DELETE: Never Forget WHERE | Chapter 6 Complete SQL Course](https://www.youtube.com/watch?v=zTKBrGQTPXE)
+- [AWS Lambda S3 Triggers Explained: Run Code When Files Land | Chapter 6 Complete AWS Lambda Course](https://www.youtube.com/watch?v=t4fRGKb6o4c)
+- [Databricks Iceberg Tables: Move Catalogs, Copy 0 Bytes](https://www.youtube.com/watch?v=cTkn7pNHhXs)
+- [Stop Giving AI Agents SQL Access. Give Them Tools Instead.](https://kuharan.medium.com/stop-giving-ai-agents-sql-access-give-them-tools-instead-d45e36443b0a?source=rss-471f406f5ef6------2)
+- [How to Assert JSON in Spark DataFrames &lpar;PySpark&rpar;](https://kuharan.medium.com/how-to-assert-json-in-spark-dataframes-pyspark-273a39fb021f?source=rss-471f406f5ef6------2)
+- [AI Agent Loop: 50 Calls, Zero Progress &lpar;Stop It in 3&rpar;](https://www.youtube.com/watch?v=gkCQWyfVXHw)
 <!-- BLOG-POST-LIST:END -->
 
 ___
