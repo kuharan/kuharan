@@ -19,6 +19,12 @@ ___
 
 ### Medium Blogs and Youtube posts
 <!-- BLOG-POST-LIST:START -->
+- [Azure CLI Explained: PowerShell and Cloud Shell Fast | Chapter 7 Complete Azure Course](https://www.youtube.com/watch?v=DfFRUAiTXrU)
+- [Your RAG Answer Was Cut in Half #Shorts](https://www.youtube.com/shorts/bTJImcO5RMI)
+- [SQL String Functions Explained: Clean Messy Text Fast | Chapter 7 Complete SQL Course](https://www.youtube.com/watch?v=PSa3EIY5vDY)
+- [AWS Lambda DynamoDB Explained: Store Orders Without Servers | Chapter 7 Complete AWS Lambda Course](https://www.youtube.com/watch?v=Cq0Au0ucb60)
+- [RAG Chunking: Why Your AI Misses the Answer &lpar;Fix the Cuts&rpar;](https://www.youtube.com/watch?v=5MbDMASipVY)
+- [Python Loops Explained: for and while Without Infinite Loops | Chapter 6 Complete Python Course](https://www.youtube.com/watch?v=A3BQdt9XAh0)
 - [Raising max_turns Will Not Fix Your Loop #Shorts](https://www.youtube.com/shorts/xF0ZoCpQ3GI)
 - [Databricks Clusters Explained: Pools, Runtimes, Cost | Chapter 6 Complete Databricks Course](https://www.youtube.com/watch?v=ofpMJPGj8Hc)
 - [Find 1 Word in 1 TB #shorts](https://www.youtube.com/shorts/msM6xt-UOP8)
@@ -28,12 +34,6 @@ ___
 - [50 Calls, Zero Progress?! AI Agent Loop #Shorts](https://www.youtube.com/shorts/cRCIIvern4g)
 - [₹3.63 Crore in 17 Minutes #shorts](https://www.youtube.com/shorts/URaFCM5oOwI)
 - [Jio Payments Bank Hack: ₹3.63 Crore in 17 Minutes | Hacking Stories](https://www.youtube.com/watch?v=IqS_5Zh5yb4)
-- [SQL INSERT UPDATE DELETE: Never Forget WHERE | Chapter 6 Complete SQL Course](https://www.youtube.com/watch?v=zTKBrGQTPXE)
-- [AWS Lambda S3 Triggers Explained: Run Code When Files Land | Chapter 6 Complete AWS Lambda Course](https://www.youtube.com/watch?v=t4fRGKb6o4c)
-- [Databricks Iceberg Tables: Move Catalogs, Copy 0 Bytes](https://www.youtube.com/watch?v=cTkn7pNHhXs)
-- [Stop Giving AI Agents SQL Access. Give Them Tools Instead.](https://kuharan.medium.com/stop-giving-ai-agents-sql-access-give-them-tools-instead-d45e36443b0a?source=rss-471f406f5ef6------2)
-- [How to Assert JSON in Spark DataFrames &lpar;PySpark&rpar;](https://kuharan.medium.com/how-to-assert-json-in-spark-dataframes-pyspark-273a39fb021f?source=rss-471f406f5ef6------2)
-- [AI Agent Loop: 50 Calls, Zero Progress &lpar;Stop It in 3&rpar;](https://www.youtube.com/watch?v=gkCQWyfVXHw)
 <!-- BLOG-POST-LIST:END -->
 
 ___
