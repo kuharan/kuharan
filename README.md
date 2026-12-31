@@ -19,21 +19,21 @@ ___
 
 ### Medium Blogs and Youtube posts
 <!-- BLOG-POST-LIST:START -->
-- [Azure CLI Explained: PowerShell and Cloud Shell Fast | Chapter 7 Complete Azure Course](https://www.youtube.com/watch?v=DfFRUAiTXrU)
-- [Your RAG Answer Was Cut in Half #Shorts](https://www.youtube.com/shorts/bTJImcO5RMI)
-- [SQL String Functions Explained: Clean Messy Text Fast | Chapter 7 Complete SQL Course](https://www.youtube.com/watch?v=PSa3EIY5vDY)
-- [AWS Lambda DynamoDB Explained: Store Orders Without Servers | Chapter 7 Complete AWS Lambda Course](https://www.youtube.com/watch?v=Cq0Au0ucb60)
-- [RAG Chunking: Why Your AI Misses the Answer &lpar;Fix the Cuts&rpar;](https://www.youtube.com/watch?v=5MbDMASipVY)
-- [Python Loops Explained: for and while Without Infinite Loops | Chapter 6 Complete Python Course](https://www.youtube.com/watch?v=A3BQdt9XAh0)
-- [Raising max_turns Will Not Fix Your Loop #Shorts](https://www.youtube.com/shorts/xF0ZoCpQ3GI)
-- [Databricks Clusters Explained: Pools, Runtimes, Cost | Chapter 6 Complete Databricks Course](https://www.youtube.com/watch?v=ofpMJPGj8Hc)
-- [Find 1 Word in 1 TB #shorts](https://www.youtube.com/shorts/msM6xt-UOP8)
-- [Databricks Search Optimization: Find One Word in 1 TB of Text](https://www.youtube.com/watch?v=q7RQ9L5UAso)
-- [PySpark Schema Explained: Data Types and StructType | Chapter 6 Complete PySpark Course](https://www.youtube.com/watch?v=2hck5bqQDJk)
-- [Azure Policy Explained: Locks, Tags, Guardrails | Chapter 6 Complete Azure Course](https://www.youtube.com/watch?v=IVoZmI1XzY8)
-- [50 Calls, Zero Progress?! AI Agent Loop #Shorts](https://www.youtube.com/shorts/cRCIIvern4g)
-- [₹3.63 Crore in 17 Minutes #shorts](https://www.youtube.com/shorts/URaFCM5oOwI)
-- [Jio Payments Bank Hack: ₹3.63 Crore in 17 Minutes | Hacking Stories](https://www.youtube.com/watch?v=IqS_5Zh5yb4)
+- [1 Credential. 2 Gemini Models Copied #Shorts](https://www.youtube.com/shorts/UjwYa3En_4Y)
+- [SQL Date Functions + ROUND: Month Totals Lie | Ch8 SQL](https://www.youtube.com/watch?v=OL2VpPS0XXc)
+- [Delta MERGE SCD Type 2: Close Missing Rows](https://www.youtube.com/watch?v=HRLf6tf_hn8)
+- [14 Indian Banks Hit in 3 Months? #Shorts](https://www.youtube.com/shorts/FgfKbKzv8mc)
+- [Google Gemini Code Stolen: 2 Models, 1 Credential](https://www.youtube.com/watch?v=xYkbX3-K4E4)
+- [Stop Using SELECT * in Production #Shorts](https://www.youtube.com/shorts/7wpFQPxpTdI)
+- [COPY INTO Rerun Loads 0 Rows. Same Name Trap? #Shorts](https://www.youtube.com/shorts/7oL4OrNPJt0)
+- [Bank of India Hack: ₹1 Shown, ₹5.22 Crore Moved | Hacking Stories Ep6](https://www.youtube.com/watch?v=1M95sRWFyqs)
+- [Databricks COPY INTO Explained: Load Files, Rerun Safely | Chapter 8 Complete Databricks Course](https://www.youtube.com/watch?v=ykWWCcSLfoQ)
+- [One Spark Task Held 73,391 Rows #Shorts](https://www.youtube.com/shorts/Gq-DL6wgVHQ)
+- [Claude Hidden Check Collected What? #Shorts](https://www.youtube.com/shorts/wXoccS8__to)
+- [Azure Bicep Explained: Deploy Storage in 1 File | Chapter 8 Complete Azure Course](https://www.youtube.com/watch?v=xUZUZMQzb4U)
+- [6 Databricks Rounds, Then Silence #Shorts](https://www.youtube.com/shorts/5YVa2kytGIA)
+- [API Gateway Lambda Explained: POST Orders, Get JSON Back | Chapter 8 Complete AWS Lambda Course](https://www.youtube.com/watch?v=ovc06s68m3g)
+- [Databricks Interview Experience: 6 Rounds, 2 Months, Rejected](https://www.youtube.com/watch?v=FlhI-JHUbCw)
 <!-- BLOG-POST-LIST:END -->
 
 ___
